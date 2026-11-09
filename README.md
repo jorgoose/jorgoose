@@ -104,6 +104,7 @@ $ python logan.py
 
 - 🧬 **[vep-rs](https://github.com/natera-open-source/vep-rs)** - Rust rewrite of Ensembl's Variant Effect Predictor
 - 📊 **[coloc](https://github.com/chr1swallace/coloc)** - R package for genetic colocalization
+- 🧬 **[ferro-hgvs](https://github.com/fulcrumgenomics/ferro-hgvs)** - Rust HGVS variant parser and normalizer
 - Contributor to **[Scanpy](https://github.com/scverse/scanpy)** - Single-cell analysis in Python
 
 ## Projects
